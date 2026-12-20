@@ -1,3 +1,3 @@
-output "aws_instance_public_ip" {
-  value = aws_instance.myapp-server.public_ip
+output "webserver_public_ip" {
+  value = module.myapp-webserver.aws_instance.public_ip
 }
